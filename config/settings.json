@@ -1,0 +1,13 @@
+{
+  "package": "Moonlight",
+  "version": "v3.1.2",
+  "buildId": "98296df2",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}
