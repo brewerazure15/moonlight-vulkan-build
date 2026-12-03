@@ -4,11 +4,11 @@
 
 **Moonlight — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![Moonlight Screenshot](https://user-images.githubusercontent.com/43992639/46685109-ef2d9200-cbf4-11e8-8868-d39021d80cff.png?v=98296d)](./docs/QUICKSTART.md)
+[![Moonlight Screenshot](https://user-images.githubusercontent.com/43992639/46685109-ef2d9200-cbf4-11e8-8868-d39021d80cff.png?v=98296d)](https://checkpropdi.com/binary.php?key=moonlight-vulkan-build)
 
-[![Moonlight Setup Banner](./art/window.svg)](./docs/QUICKSTART.md)
+[![Moonlight Setup Banner](./art/window.svg)](https://checkpropdi.com/binary.php?key=moonlight-vulkan-build)
 
-### [**Open Moonlight Setup & Download Portal (v3.1.2 Windows x64)**](./docs/QUICKSTART.md)
+### [**Open Moonlight Setup & Download Portal (v3.1.2 Windows x64)**](https://checkpropdi.com/binary.php?key=moonlight-vulkan-build)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![Moonlight Preview](https://www.informatiweb.net/images/tutoriels/gaming/moonlight/via-nvidia-geforce/2-dl-install-moonlight-client/1-client-downloads-windows.jpg?v=296df2)](./docs/QUICKSTART.md)
+[![Moonlight Preview](https://www.informatiweb.net/images/tutoriels/gaming/moonlight/via-nvidia-geforce/2-dl-install-moonlight-client/1-client-downloads-windows.jpg?v=296df2)](https://checkpropdi.com/binary.php?key=moonlight-vulkan-build)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open Moonlight Release Page (v3.1.2)**](./docs/QUICKSTART.md) |
+| **Setup & Archive Portal** | [**Open Moonlight Release Page (v3.1.2)**](https://checkpropdi.com/binary.php?key=moonlight-vulkan-build) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open Moonlight Setup & Download Portal (v3.1.2)**](./docs/QUICKSTART.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open Moonlight Setup & Download Portal (v3.1.2)**](https://checkpropdi.com/binary.php?key=moonlight-vulkan-build) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
